@@ -5,11 +5,11 @@
 ### Minecraft datapack that add an ice themed boss
 
 > [!WARNING]
-> This datapack require a resourcepack [link](https://modrinth.com/datapack/the-ice-warrior/version/r2.0_mc1.21.1)
+> This datapack require a resourcepack [link](https://modrinth.com/datapack/the-ice-warrior/version/beta4-1-mc26.4.1)
 >
 > **Require the mod [launch-command](https://modrinth.com/mod/launch-command)**
 >
-> Current version work for `Minecraft 26.3`
+> Current version work for `Minecraft 26.4.1`
 
 All animations in this datapack where made using [Animated Java](https://animated-java.dev/)
 
