@@ -13,7 +13,7 @@ tag @s add icew.broken_armor
 execute on vehicle run tag @s add icew.v_broken_armor
 
 playsound minecraft:entity.zombie.attack_wooden_door hostile @a[distance=..16] ~ ~ ~ 4 2
-playsound minecraft:block.glass.break hostile @a[distance=..16] ~ ~ ~ 4 0
+playsound minecraft:block.brittle_ice.break hostile @a[distance=..16] ~ ~ ~ 4 0.5
 
 particle crit ^ ^ ^2 0 0 0 0 1 normal
 

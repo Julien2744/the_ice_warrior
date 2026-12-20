@@ -1,6 +1,6 @@
 # particles
 execute unless score @s icew.phase matches 3 run playsound minecraft:entity.breeze.death hostile @a[distance=..16] ~ ~ ~ 4 0
-execute unless score @s icew.phase matches 3 run particle minecraft:snowflake ~ ~-1 ~ 0 0 0 0.1 17 normal
+execute unless score @s icew.phase matches 3 run particle minecraft:freezing ~ ~-1 ~ 0.5 0.5 0.5 0.3 20 normal
 execute unless score @s icew.phase matches 3 run particle minecraft:poof ~ ~-1 ~ 0.25 0.25 0.25 0 25 normal
 
 # loots

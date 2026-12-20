@@ -6,7 +6,7 @@ execute store result score @s icew.math.mem run data get entity @s Item.componen
 # return to optimise + no feedback particle
 execute if score @s icew.math.mem matches 0 run return 1
 
-particle minecraft:snowflake ~ ~0.25 ~ 0 0 0 0 1 normal
+particle minecraft:freezing ~ ~0.25 ~ 0 0 0 0 1 normal
 
 # remove set amount of damage
 execute unless score @s icew.math.mem matches 0 run \

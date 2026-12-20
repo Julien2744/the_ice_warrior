@@ -5,7 +5,7 @@ execute if score @s icew.attCooldown matches 45 run return run data modify entit
 
 execute if score @s icew.attCooldown matches 75 run return run playsound minecraft:block.trial_spawner.spawn_item hostile @a[distance=..16] ~ ~ ~ 1 0
 
-execute if score @s icew.attCooldown matches 123 run playsound minecraft:block.glass.break block @a[distance=..16] ~ ~ ~ 1 1
+execute if score @s icew.attCooldown matches 123 run playsound minecraft:event.mob_effect.freezing block @a[distance=..16] ~ ~ ~ 1 1
 execute if score @s icew.attCooldown matches 123 run return run summon block_display ~-0.05 ~-0.05 ~-0.05 {Tags:["icew.ice_room_break"],transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[2.1f,3.1f,2.1f]},block_state:{id:"minecraft:frosted_ice",properties:{age:"2"}}}
 
 execute if score @s icew.attCooldown matches 137 run return run data merge entity @n[type=block_display,tag=icew.ice_room_break,distance=..1] {block_state:{id:"minecraft:frosted_ice",properties:{age:"3"}}}

@@ -9,6 +9,8 @@ execute if entity @s[tag=!icew.bait_hurt,tag=!icew.master_parry] run \
     playsound entity.player.hurt hostile @a[distance=..16] ~ ~ ~ 2 1
 execute if entity @s[tag=!icew.bait_hurt,tag=icew.v_broken_armor] run \
     particle block{block_state:"minecraft:packed_ice"} ~ ~0.75 ~ 0.25 0.25 0.25 0 3 normal
+execute if entity @s[tag=!icew.bait_hurt,tag=icew.v_broken_armor] run \
+    playsound minecraft:entity.ice_ball.break hostile @a[distance=..16] ~ ~ ~ 2 1
 
 function icewarrior:boss/update_health_pour
 

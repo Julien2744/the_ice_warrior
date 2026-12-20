@@ -16,7 +16,7 @@ tellraw @s [{"text":" "}]
 tellraw @s [{"text":" "}]
 
 #upper text
-tellraw @s [{"color":"#9FC0FA","text":"❄"},{"bold":true,"color":"aqua","text":" The Ice Warrior "},{"bold":false,"color":"#9FC0FA","text":"❄"},{"bold":false,"color":"dark_gray","text":" r3.1 mc26.3"},{"bold":false,"color":"aqua","text":" config:"}]
+tellraw @s [{"atlas":"minecraft:gui","sprite":"mob_effect/freezing",bold:false,shadow_color:0,color:"white"},{"bold":true,"color":"aqua",shadow_color:-16777216,"text":" The Ice Warrior "},{"atlas":"minecraft:gui","sprite":"mob_effect/freezing",bold:false,shadow_color:0,color:"white"},{"bold":false,"color":"dark_gray",shadow_color:-16777216,"text":" beta4-1 mc26.4.1"},{"bold":false,"color":"aqua",shadow_color:-16777216,"text":" config:"}]
 tellraw @s [{"text":" "}]
 
 #no_bossbar
@@ -34,7 +34,7 @@ execute if score #icew.config icew.config.can_change_phase matches 1 \
 tellraw @s [{"text":" "}]
 
 #set_change_phase
-tellraw @s [{"color":"dark_gray","text":"   - "},{"color":"gray","text":"↑ "},{"color":"white","text":"Change phase at : "},{"click_event":{"action":"suggest_command","command":"/function icewarrior:config/change_phase {value:...}"},"color":"#005FEE","score":{"name":"#icew.config","objective":"icew.config.change_phase"},"underlined":true},"  ",{"color":"#005FEE","italic":false,"text":"% hp  "},{"color":"#005FEE","hover_event":{"action":"show_text","value":[{"text":"How low does the boss need to be in order to change phase\ndefault 50"}]},"text":"ⓘ"}]
+tellraw @s [{"color":"dark_gray","text":"   - "},{"color":"gray","text":"↑ "},{"color":"white","text":"Change phase at : "},{"click_event":{"action":"suggest_command","command":"/function icewarrior:config/change_phase {value:...}"},"color":"#005FEE","score":{"name":"#icew.config","objective":"icew.config.change_phase"},"underlined":true},{"color":"#005FEE","italic":false,"text":"% hp  "},{"color":"#005FEE","hover_event":{"action":"show_text","value":[{"text":"How low does the boss need to be in order to change phase\ndefault 50"}]},"text":"ⓘ"}]
 tellraw @s [{"text":" "}]
 
 #set_phase1_max_combo

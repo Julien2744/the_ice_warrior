@@ -1,5 +1,5 @@
 data modify entity @n[type=item_display,tag=aj.ice_warrior.bone.trident,distance=..4] item.components."minecraft:enchantment_glint_override" set value 0b
-execute positioned ^ ^ ^1 rotated 0 90 positioned ~ ~-1.9 ~ run function icewarrior:boss/effects/snowflake_particles
+execute positioned ^ ^ ^1 rotated 0 90 positioned ~ ~-1.75 ~ run function icewarrior:boss/effects/snowflake_particles
 
 execute positioned ^ ^ ^1 positioned ~ ~-1.5 ~ run function icewarrior:boss/attacks/damage/master_trident_smash
 
